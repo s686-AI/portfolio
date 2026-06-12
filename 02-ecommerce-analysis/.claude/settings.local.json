@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import py_compile; py_compile.compile\\('code/07_web_display.py', doraise=True\\)\")",
+      "Bash(timeout 5 python 07_web_display.py)",
+      "Bash(python 07_web_display.py)",
+      "Bash(curl -s http://127.0.0.1:5000)",
+      "Bash(kill %1)"
+    ]
+  }
+}

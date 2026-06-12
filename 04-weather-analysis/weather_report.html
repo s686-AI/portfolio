@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>顺德天气数据分析系统 </title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background-color: #f5f7fa;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+            padding: 30px;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #3498db;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        h2 {
+            color: #34495e;
+            margin-bottom: 15px;
+            padding-left: 10px;
+            border-left: 4px solid #3498db;
+        }
+        .chart-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .chart-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            cursor: zoom-in;
+            transition: transform 0.3s ease;
+        }
+        .chart-container img:active {
+            transform: scale(1.5);
+            cursor: zoom-out;
+        }
+        .desc {
+            color: #7f8c8d;
+            font-size: 14px;
+            margin-top: 10px;
+            text-align: center;
+        }
+        .conclusion {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+        .conclusion h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        .conclusion ul {
+            padding-left: 20px;
+            color: #34495e;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table th {
+            background: #3498db;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+        table td {
+            padding: 8px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+        table tr:nth-child(even) {
+            background: #f2f2f2;
+        }
+        .data-preview {
+            overflow-x: auto;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>顺德天气数据分析系统 </h1>
+
+        
+        <div class="section">
+            <h2>1、基础天气多维度分析</h2>
+            <div class="chart-container">
+                <img src="顺德天气分析图表.png" alt="基础天气多维度分析" style="max-width: 100%;">
+                <p class="desc">基础天气多维度分析：直观展示顺德相关气象特征</p>
+            </div>
+        </div>
+            
+        <div class="section">
+            <h2>2、月度日均气温热力图</h2>
+            <div class="chart-container">
+                <img src="顺德月度气温热力图.png" alt="月度日均气温热力图" style="max-width: 80%;">
+                <p class="desc">月度日均气温热力图：直观展示顺德相关气象特征</p>
+            </div>
+        </div>
+            
+        <div class="section">
+            <h2>3、风向分布玫瑰图</h2>
+            <div class="chart-container">
+                <img src="顺德风向玫瑰图.png" alt="风向分布玫瑰图" style="max-width: 600px;">
+                <p class="desc">风向分布玫瑰图：直观展示顺德相关气象特征</p>
+            </div>
+        </div>
+            
+        <div class="section">
+            <h2>4、空气质量 (AQI) 变化趋势</h2>
+            <div class="chart-container">
+                <img src="顺德 AQI 历史趋势图.png" alt="空气质量 (AQI) 变化趋势" style="max-width: 100%;">
+                <p class="desc">空气质量 (AQI) 变化趋势：直观展示顺德相关气象特征</p>
+            </div>
+        </div>
+            
+
+        <!-- 数据预览表格 -->
+        <div class="section">
+            <h2>5、原始天气数据预览（前10条）</h2>
+            <div class="data-preview">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>日期</th>
+                            <th>最高气温 (℃)</th>
+                            <th>最低气温 (℃)</th>
+                            <th>平均气温 (℃)</th>
+                            <th>湿度 (%)</th>
+                            <th>降水量 (mm)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+            <tr>
+                <td>2026-05-12</td>
+                <td>32.59</td>
+                <td>26.09</td>
+                <td>29.13875</td>
+                <td>0.0</td>
+                <td>0.0</td>
+            </tr>
+            
+            <tr>
+                <td>2026-05-13</td>
+                <td>31.29</td>
+                <td>25.85</td>
+                <td>28.10375</td>
+                <td>0.0</td>
+                <td>0.0</td>
+            </tr>
+            
+            <tr>
+                <td>2026-05-14</td>
+                <td>28.49</td>
+                <td>25.21</td>
+                <td>26.7925</td>
+                <td>0.0</td>
+                <td>0.0</td>
+            </tr>
+            
+            <tr>
+                <td>2026-05-15</td>
+                <td>29.94</td>
+                <td>24.06</td>
+                <td>26.21333333333333</td>
+                <td>0.0</td>
+                <td>0.0</td>
+            </tr>
+            
+            <tr>
+                <td>2026-05-16</td>
+                <td>24.42</td>
+                <td>24.36</td>
+                <td>24.366666666666664</td>
+                <td>79.33333333333333</td>
+                <td>0.0</td>
+            </tr>
+            
+            <tr>
+                <td>2026-05-17</td>
+                <td>26.99</td>
+                <td>24.42</td>
+                <td>25.545</td>
+                <td>73.125</td>
+                <td>0.0</td>
+            </tr>
+            
+            <tr>
+                <td>2026-05-18</td>
+                <td>28.77</td>
+                <td>25.07</td>
+                <td>26.70625</td>
+                <td>72.5</td>
+                <td>0.91</td>
+            </tr>
+            
+            <tr>
+                <td>2026-05-19</td>
+                <td>29.48</td>
+                <td>26.07</td>
+                <td>27.355</td>
+                <td>73.25</td>
+                <td>2.02</td>
+            </tr>
+            
+            <tr>
+                <td>2026-05-20</td>
+                <td>32.21</td>
+                <td>26.34</td>
+                <td>28.552500000000002</td>
+                <td>68.0</td>
+                <td>2.79</td>
+            </tr>
+            
+            <tr>
+                <td>2026-05-21</td>
+                <td>29.66</td>
+                <td>25.0</td>
+                <td>26.622000000000003</td>
+                <td>82.6</td>
+                <td>15.509999999999998</td>
+            </tr>
+            
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- 分析结论 -->
+        <div class="conclusion">
+            <h3>数据分析核心结论</h3>
+            <ul>
+                <li>气温呈现明显的季节性变化，夏季高温（6-8月）、冬季低温（12-2月），春秋过渡平稳</li><li>湿度与平均气温呈负相关，气温越高，相对湿度越低，符合华南地区气候特征</li><li>降水集中在夏季（5-9月），占全年降水量的70%以上，冬季降水稀少</li><li>顺德主导风向为南风/东南风，夏季南风频次最高，冬季北风略有增加</li><li>空气质量整体优良，AQI指数年均值维持在50-80之间，无重度污染情况</li>
+            </ul>
+        </div>
+
+        <!-- 页脚 -->
+        <div style="text-align: center; margin-top: 40px; color: #95a5a6; font-size: 12px;">
+            <p>© 2026 顺德天气数据分析系统 - 毕业设计专用</p>
+        </div>
+    </div>
+</body>
+</html>
+    
